@@ -12,11 +12,9 @@ time by default, with a cooldown and a penalty for switching — and it is what 
 at a faction's terminal, while your *standing* decides what you can craft, what rates you
 get, and which one-time rewards and progression gates open.
 
-Version 0.1.0-beta.1 keeps its content honest and vanilla-flavoured: faction perks are gated
-recipes for vanilla items, cosmetics are pre-styled vanilla banners, and the one block — the
-Faction Trade Terminal — uses the vanilla merchant screen. There are no custom textures, no
-faction gear items and no per-faction machines in this release; what is documented here is
-exactly what ships.
+Use a Faction Registry to choose an allegiance, then visit a Contract Board to
+take daily assignments. Faction outposts offer both, alongside an Envoy, Guards
+and the faction's own Trade Terminal.
 
 ## Contents
 
@@ -28,17 +26,20 @@ exactly what ships.
 - [Configuration](Configuration) — every config key, its default and what it does.
 - [Trading](Trading) — the Faction Trade Terminal: membership, sneak-cycling, tier-scaled
   offers, earning standing by trading, and buying your faction's banner.
+- [Outposts and Guards](Outposts-and-Guards) — discovering outposts and trading with Envoys.
+- [Contracts](Contracts) — the standalone Contract Board, daily objectives and rewards.
+- [Faction gear](Faction-Gear) — armour sets, active bonuses and trade-offs.
+- [Machines](Machines) — faction machines, including the Community Workbench.
 - [Gated recipes](Gated-Recipes) — the seven shipped faction perk recipes, the
   `nerofactions:gated` recipe format for pack authors, and the
   `nerofactions:reputation_tier` event channel for quest authors.
 - [Privacy](Privacy) — what is stored, export, erasure and retention, in practical terms.
-- [Link module](Link-Module) — what a paired Neroland companion app can see (and what it
-  can never do).
+- [Link module](Link-Module) — snapshots and the companion app's contract reroll.
 
 ## Requirements
 
-- **Minecraft 26.1.2 or 26.2** on **NeoForge**, **MinecraftForge/Forge** or **Fabric**.
-- **Neroland Core 1.15.0 or newer** — required, and the only dependency. NeroFactions
+- **Minecraft 26.3** on **NeoForge**, **MinecraftForge/Forge** or **Fabric**.
+- **Neroland Core 1.17.5 or newer** — required, and the only dependency. NeroFactions
   refuses to load against an older Core.
 - Everything else is optional: with **NeroQuests** installed, the shipped quest chapter
   *Standing Among the Stars* appears in the quest book, quests can pay reputation and gate on
@@ -47,8 +48,8 @@ exactly what ships.
 
 ## Quick start
 
-1. `/nerofactions factions` — list the seven factions.
-2. `/nerofactions join <faction>` — pledge to one (e.g. `/nerofactions join space_guild`).
+1. Craft or find a **Faction Registry** to browse the seven factions and pledge.
+2. Visit a **Contract Board** for daily assignments.
 3. Craft a **Faction Trade Terminal** (iron + emerald + smooth stone — ungated, anyone can
    place one) and sell your faction its speciality goods; kill hostile monsters while a
    member.
