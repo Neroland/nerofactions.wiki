@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerofactions/privacy/>
+
 # Privacy
 
 The practical version of what NeroFactions stores about players and the rights you have

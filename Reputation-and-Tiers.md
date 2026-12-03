@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerofactions/reputation-and-tiers/>
+
 # Reputation & tiers
 
 Standing (reputation) is a per-player integer with each faction, stored on the server. It

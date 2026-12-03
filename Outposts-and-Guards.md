@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerofactions/outposts-and-guards/>
+
 # Outposts and Guards
 
 Each of the seven factions has a small outpost with a Faction Registry, Contract

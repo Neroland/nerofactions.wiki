@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerofactions/gated-recipes/>
+
 # Gated recipes & the tier event channel
 
 This page covers the faction perk recipes players unlock, the `nerofactions:gated` recipe

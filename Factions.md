@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerofactions/factions/>
+
 # The seven factions
 
 NeroFactions ships seven factions. Each is defined entirely in data — display name, theme,

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerofactions/trading/>
+
 # Trading — the Faction Trade Terminal
 
 The **Faction Trade Terminal** is a shared counter. A crafted terminal serves the factions

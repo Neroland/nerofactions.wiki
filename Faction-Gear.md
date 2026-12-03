@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerofactions/faction-gear/>
+
 # Faction gear
 
 Signature tools have Member-tier recipes. Faction armour has Trusted-tier

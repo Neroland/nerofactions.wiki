@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerofactions/link-module/>
+
 # Link module — what a companion app can see
 
 If your server also runs the separate **NeroLink** bridge mod, a companion app a player has
